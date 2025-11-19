@@ -3,7 +3,7 @@ import "../styles/WeatherCard.css";
 
 function WeatherCard({ weather }) {
 
-  // Prevent runtime crashes
+
   if (
     !weather ||
     !weather.main ||

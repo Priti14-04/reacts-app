@@ -41,7 +41,7 @@ body {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* HEADER */
+
 .app-header {
   text-align: center;
   color: #fff;
@@ -59,7 +59,7 @@ body {
   opacity: 0.85;
 }
 
-/* ERROR MESSAGE */
+
 .error-message {
   background: rgba(255, 80, 80, 0.8);
   color: white;
@@ -72,7 +72,7 @@ body {
   backdrop-filter: blur(10px);
 }
 
-/* LOADING */
+
 .loading {
   display: flex;
   flex-direction: column;
@@ -96,7 +96,7 @@ body {
   font-weight: 500;
 }
 
-/* ANIMATIONS */
+
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
@@ -106,7 +106,7 @@ body {
   to { transform: translateY(0); opacity: 1; }
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 600px) {
   .container {
     padding: 1.5rem;
